@@ -1,12 +1,22 @@
 class myElement extends HTMLElement {
     constructor() {
         super();
-        this.attachShadow({ mode: 'open' });
-
-        this.title = this.getAttribute('title');
-        this.parrafo = this.getAttribute('parrafo');
-        this.img = this.getAttribute('img');
-        
+        this.attachShadow({ mode: 'open' }); 
+    }
+    static get observedAttributes() {
+        return ['title', 'parrafo', 'img'];
+    }
+    attributeChangedCallback(attribute, oldVal, newVal) {
+        if(attribute === "title") {
+            this.title = newVal;
+        }
+        if(attribute === "parrafo") {
+            this.parrafo = newVal;
+        }
+        if(attribute === "img") {
+            this.img = newVal;
+        }
+          
     }
     getTemplate() {
         const template = document.createElement('template');

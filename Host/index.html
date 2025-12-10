@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Template</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        my-element {
+            margin: 20px 0;
+        }
+        article.card {
+            border: 2px solid red;
+            padding: 20px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <h2>Soy un titulo</h2>
+
+    <!-- Componente 1: Estilos por defecto (gris) -->
+    <my-element>
+        <span slot="title">Hola soy el componente 1 (gris)</span>
+        <span slot="parrafo">Soy otro texto desde el segundo slot</span>
+    </my-element>
+
+    <!-- Componente 2: Con clase .blue -->
+    <my-element class="blue">
+        <span slot="title">Hola soy el componente 2 (azul)</span>
+        <span slot="parrafo">Soy otro texto desde el segundo slot</span>
+    </my-element>
+
+    <!-- Componente 3: Con atributo yellow -->
+    <my-element yellow>
+        <span slot="title">Hola soy el componente 3 (amarillo)</span>
+        <span slot="parrafo">Soy otro texto desde el segundo slot</span>
+    </my-element>
+
+    <!-- Componente 4: Dentro de article.card para probar :host-context -->
+    <article class="card">
+        <my-element>
+            <span slot="title">Componente 4 (dentro de article.card)</span>
+            <span slot="parrafo">Este componente tiene max-width: 100%</span>
+        </my-element>
+    </article>
+    
+    <script type="module" src="./my-element.js"></script>
+    
+</body>
+</html>
