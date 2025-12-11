@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto con Componentes - API</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+        header {
+            background: #333;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        h1 {
+            font-size: 2em;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🛍️ Tienda Online - Nike Collection</h1>
+        <p>Productos destacados y más de nuestra colección</p>
+    </header>
+
+    <main style="padding: 20px; max-width: 1400px; margin: 0 auto;">
+        <section style="margin-bottom: 40px;">
+            <h2 style="text-align: center; color: #333; margin-bottom: 20px; font-size: 28px;">⭐ Producto Destacado</h2>
+            
+            <div style="display: flex; justify-content: center; padding: 20px;">
+                <!-- Tarjeta hardcodeada de Nike con rotación -->
+                <product-card 
+                    rotated
+                    img="./imgs/nike-blue.png"
+                    title="Nike Zoom 2025"
+                    description="This Nike basketball shoe features a striking royal blue colorway with a textured upper and signature Swoosh branding. The mid-top silhouette offers ankle support, while Nike Zoom technology in the midsole provides responsive cushioning. The wavy white outsole pattern ensures traction on court. It includes the number 10 detail and pull tabs for easy wearing."
+                    price="79.99"
+                    collection="Basketball">
+                </product-card>
+            </div>
+        </section>
+
+        <section>
+            <h2 style="text-align: center; color: #333; margin-bottom: 20px; font-size: 28px;">🛍️ Más Productos</h2>
+            
+            <!-- Componente que carga 3 productos de la API -->
+            <product-list limit="3"></product-list>
+        </section>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+</body>
+</html>

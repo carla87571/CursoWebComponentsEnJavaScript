@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos desde API</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+        header {
+            background: #333;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        h1 {
+            font-size: 2em;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🛍️ Tienda Online - Todo Deporte</h1>
+        <p>Productos cargados dinámicamente desde la API</p>
+    </header>
+
+    <!-- Este componente cargará automáticamente los productos de la API -->
+    <product-list></product-list>
+
+    <script type="module" src="./app.js"></script>
+</body>
+</html>
